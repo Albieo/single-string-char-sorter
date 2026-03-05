@@ -9,10 +9,10 @@ import java.util.List;
 @Getter
 public class CharacterResponse {
 
-    private List<String> result;
+    private List<String> word;
 
-    public CharacterResponse(List<String> result) {
-        this.result = result;
+    public CharacterResponse(List<String> word) {
+        this.word = word;
     }
 
 }

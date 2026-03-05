@@ -20,8 +20,8 @@ public class CharacterController {
 
     @PostMapping("/process")
     public ResponseEntity<CharacterResponse> processCharacters(@Valid @RequestBody DataRequest request) {
-        List<String> result = characterService.processCharacters(request.getData());
-        CharacterResponse response = new CharacterResponse(result);
+        List<String> word = characterService.processCharacters(request.getData());
+        CharacterResponse response = new CharacterResponse(word);
 
         return ResponseEntity.ok(response);
     }
